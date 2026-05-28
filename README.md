@@ -8,3 +8,13 @@ Também tenho grande interesse por Inteligência Artificial e inovação tecnol�
 Atualmente estou cursando Programador de TI pelo SENAI, onde venho desenvolvendo conhecimentos em programação, lógica, desenvolvimento de sistemas e trabalho em equipe. A cada novo aprendizado, tenho ainda mais certeza de que quero construir minha carreira na área da tecnologia.
 
 Estou em busca de oportunidades para crescer profissionalmente, adquirir experiência e colocar meus conhecimentos em prática, sempre com dedicação, responsabilidade e vontade de aprender.
+
+
+
+## 📫 Contato
+
+<p align="center">
+  <a href="http://linkedin.com/in/fernanda-braga-da-silva-chaves-4a6411316/" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
+  </a>
+  
