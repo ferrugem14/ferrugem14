@@ -10,9 +10,20 @@ Atualmente estou cursando Programador de TI pelo SENAI, onde venho desenvolvendo
 Estou em busca de oportunidades para crescer profissionalmente, adquirir experiência e colocar meus conhecimentos em prática, sempre com dedicação, responsabilidade e vontade de aprender.
 
 
+## 🛠️ Tecnologias & Ferramentas
+<p align="center">
+  <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" />
+  <img src="https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visual-studio-code&logoColor=white" />
+  <img src="https://img.shields.io/badge/Pacote_Office-D83B01?style=flat-square&logo=microsoft-office&logoColor=white" />
+  <img src="https://img.shields.io/badge/Windows-0078D6?style=flat-square&logo=windows&logoColor=white" />
+  <img src="https://img.shields.io/badge/Informática_Básica-555555?style=flat-square" />
+  <img src="https://img.shields.io/badge/Lógica_de_Programação-6A1B9A?style=flat-square" />
+  <img src="https://img.shields.io/badge/HTML5_Iniciante-E34F26?style=flat-square&logo=html5&logoColor=white" />
+  <img src="https://img.shields.io/badge/CSS3_Iniciante-1572B6?style=flat-square&logo=css3&logoColor=white" />
+</p>
+
 
 ## 📫 Contato
-
 <p align="center">
   <a href="http://linkedin.com/in/fernanda-braga-da-silva-chaves-4a6411316/" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
